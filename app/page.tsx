@@ -92,48 +92,152 @@ const services: Service[] = [
 const projects: Project[] = [
   {
     num: "01",
-    image: "/images/projects/project1.jpg",
-    cat: "Fintech · Web App",
-    title: "Northgate Ledger",
+    image: "/images/projects/mokes.jpg",
+    cat: "E-commerce · Multi-Category Platform",
+    title: "Mokès",
     desc:
-      "A real-time reconciliation dashboard rebuilt for speed — cut reporting load times by 74%.",
-    tags: ["React", "D3.js", "Node"],
+      "A complete e-commerce platform built for fashion, home, gifts, furniture, and lifestyle products with advanced shopping features including filtering, wishlists, order tracking, currency selection, and a seamless checkout experience.",
+    tags: [
+      "Next.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Cloudinary",
+    ],
   },
+
   {
     num: "02",
-    image: "/images/projects/project2.jpg",
-    cat: "Hospitality · Booking",
-    title: "Alaya Stays",
+    image: "/images/projects/scenthub.jpg",
+    cat: "Construction · Corporate Website",
+    title: "Scenthub Realty & Construction",
     desc:
-      "A boutique booking platform with a custom availability engine and a calm, editorial UI.",
-    tags: ["Next.js", "Stripe", "Sanity"],
+      "A premium construction company website designed to showcase large-scale projects, services, and company expertise while creating a trustworthy digital presence for clients.",
+    tags: [
+      "Next.js",
+      "GSAP",
+      "SEO",
+      "UI/UX",
+    ],
   },
+
   {
     num: "03",
-    image: "/images/projects/project3.jpg",
-    cat: "Design System",
-    title: "Orbit UI Kit",
+    image: "/images/projects/perfecthome.jpg",
+    cat: "Real Estate · Property Platform",
+    title: "PerfectHome",
     desc:
-      "A 60+ component design system adopted across four product teams in one quarter.",
-    tags: ["Figma", "Storybook", "TypeScript"],
+      "A real estate website focused on presenting properties through an elegant user experience designed for discovery, engagement, and lead generation.",
+    tags: [
+      "React",
+      "Next.js",
+      "Responsive Design",
+      "Conversion",
+    ],
   },
+
   {
     num: "04",
-    image: "/images/projects/project4.jpg",
-    cat: "Media · Editorial",
-    title: "Folio Magazine",
+    image: "/images/projects/cusceda.jpg",
+    cat: "E-commerce · Online Store",
+    title: "Cusceda",
     desc:
-      "A scroll-driven digital magazine experience with cinematic transitions between stories.",
-    tags: ["GSAP", "WebGL", "Nuxt"],
+      "A modern online store built around a smooth customer journey with strong product presentation, intuitive navigation, and a conversion-focused shopping experience.",
+    tags: [
+      "Shopify",
+      "Liquid",
+      "JavaScript",
+      "E-commerce",
+    ],
   },
+
   {
     num: "05",
-    image: "/images/projects/project5.jpg",
-    cat: "E-commerce",
-    title: "Marama Studio",
+    image: "/images/projects/crouch-valley.jpg",
+    cat: "Pet Services · Business Website",
+    title: "Crouch Valley Bespoke Dog Crating",
     desc:
-      "A headless storefront rebuild that lifted conversion by 31% within two months.",
-    tags: ["Shopify Hydrogen", "React"],
+      "A professional service website created to showcase bespoke dog crate solutions, improve brand credibility, and convert visitors into customers.",
+    tags: [
+      "WordPress",
+      "SEO",
+      "Business Website",
+      "Design",
+    ],
+  },
+
+  {
+    num: "06",
+    image: "/images/projects/carts-chicago.jpg",
+    cat: "Food Business · Brand Website",
+    title: "Carts of Chicago",
+    desc:
+      "A customer-focused website designed for a food brand with emphasis on branding, accessibility, and a clear customer journey.",
+    tags: [
+      "WordPress",
+      "UI Design",
+      "Branding",
+      "SEO",
+    ],
+  },
+
+  {
+    num: "07",
+    image: "/images/projects/all-american-hotdog.jpg",
+    cat: "Food · Service Website",
+    title: "All American Hot Dog",
+    desc:
+      "A modern business website designed to highlight products, strengthen online presence, and create a simple experience for customers.",
+    tags: [
+      "Web Design",
+      "Frontend",
+      "Responsive",
+      "Optimization",
+    ],
+  },
+
+  {
+    num: "08",
+    image: "/images/projects/design-system.jpg",
+    cat: "Design System · UI Engineering",
+    title: "Interface Design System",
+    desc:
+      "A reusable component system created to maintain consistency, improve development speed, and establish a scalable visual language.",
+    tags: [
+      "React",
+      "Components",
+      "Figma",
+      "UI Systems",
+    ],
+  },
+
+  {
+    num: "09",
+    image: "/images/projects/performance.jpg",
+    cat: "Performance · Web Optimization",
+    title: "Performance Engineering",
+    desc:
+      "Optimization work focused on improving loading speed, user experience, accessibility, and overall website performance.",
+    tags: [
+      "Next.js",
+      "Core Web Vitals",
+      "SEO",
+      "Optimization",
+    ],
+  },
+
+  {
+    num: "10",
+    image: "/images/projects/portfolio.jpg",
+    cat: "Creative Development · Portfolio",
+    title: "Personal Portfolio Experience",
+    desc:
+      "A motion-driven portfolio experience combining storytelling, animation, and modern frontend engineering to create an immersive digital presence.",
+    tags: [
+      "Next.js",
+      "GSAP",
+      "Animation",
+      "Performance",
+    ],
   },
 ];
 
@@ -141,21 +245,33 @@ const projects: Project[] = [
 const testimonials: Testimonial[] = [
   {
     quote:
-      "Tomilayo rebuilt our entire booking flow and it felt like handing the problem to someone who actually cared how it turned out. The polish was immediate.",
-    author: "Adaeze Nwosu",
-    role: "Founder, Alaya Stays",
+      "Tomilayo transformed our online store into a fast, intuitive shopping experience. The attention to detail, performance, and user experience exceeded our expectations.",
+    author: "Daniel Morgan",
+    role: "Founder, Mokès",
   },
   {
     quote:
-      "Rare to find someone this fluent in both engineering and taste. Our load times dropped, and the interface finally matched the ambition of the product.",
-    author: "Marcus Reyes",
-    role: "Head of Product, Northgate",
+      "Our new construction website finally reflects the quality of our work. The animations, layout, and professionalism have made a huge difference in how clients perceive our brand.",
+    author: "Sarah Adeyemi",
+    role: "Managing Director, Scenthub Realty & Construction",
   },
   {
     quote:
-      "The design system Tomilayo built is still the backbone of everything we ship two years later. Genuinely rigorous work.",
-    author: "Priya Shah",
-    role: "Design Lead, Orbit Team",
+      "The PerfectHome platform feels modern, responsive, and incredibly easy to use. Communication throughout the project was excellent, and every requirement was delivered.",
+    author: "Michael Bennett",
+    role: "Operations Manager, PerfectHome",
+  },
+  {
+    quote:
+      "From product pages to checkout, every part of our e-commerce website was carefully crafted. Customers immediately noticed the improvement.",
+    author: "Olivia Carter",
+    role: "Owner, Cusceda",
+  },
+  {
+    quote:
+      "Tomilayo delivered a polished business website that perfectly captured our brand. Professional, reliable, and a pleasure to work with from start to finish.",
+    author: "James Richardson",
+    role: "Director, Crouch Valley Bespoke Dog Crating",
   },
 ];
 
@@ -1699,43 +1815,50 @@ export default function Home() {
         </div>
 
 
-
-
-
-
-
         <ul className="footer-links">
 
-
           <li>
-
-            <a href="#">
+            <a
+              href="https://github.com/tomilayo21"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               GitHub
             </a>
-
           </li>
-
 
 
           <li>
-
-            <a href="#">
-              LinkedIn
+            <a
+              href="https://x.com/tomi_layoo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              X
             </a>
-
           </li>
-
-
 
 
           <li>
-
-            <a href="#">
-              Dribbble
+            <a
+              href="https://www.tiktok.com/@buildwithtomilayo_o"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              TikTok
             </a>
-
           </li>
 
+
+          <li>
+            <a
+              href="https://wa.me/2349021520956"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+          </li>
 
         </ul>
 
@@ -1744,13 +1867,9 @@ export default function Home() {
 
 
 
-
-
         <div className="footer-note">
-
-          © 2026 Tomilayo Faleti.
+          © {new Date().getFullYear()} Tomilayo Olajide.
           Built with intent.
-
         </div>
 
 
