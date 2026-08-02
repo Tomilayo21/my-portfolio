@@ -92,7 +92,7 @@ const services: Service[] = [
 const projects: Project[] = [
   {
     num: "01",
-    image: "/images/projects/mokes.jpg",
+    image: "/Projects/screencapture-mokes-vercel-app-2026-07-07-11_13_03~2.jpg",
     cat: "E-commerce · Multi-Category Platform",
     title: "Mokès",
     desc:
@@ -107,7 +107,7 @@ const projects: Project[] = [
 
   {
     num: "02",
-    image: "/images/projects/scenthub.jpg",
+    image: "/Projects/Screenshot 2026-07-30 203058.png",
     cat: "Construction · Corporate Website",
     title: "Scenthub Realty & Construction",
     desc:
@@ -122,7 +122,7 @@ const projects: Project[] = [
 
   {
     num: "03",
-    image: "/images/projects/perfecthome.jpg",
+    image: "/Projects/perfect-home-rouge.vercel.app_properties.jpg",
     cat: "Real Estate · Property Platform",
     title: "PerfectHome",
     desc:
@@ -137,7 +137,7 @@ const projects: Project[] = [
 
   {
     num: "04",
-    image: "/images/projects/cusceda.jpg",
+    image: "/Projects/screencapture-localhost-3000-2025-10-13-03_32_09.jpg",
     cat: "E-commerce · Online Store",
     title: "Cusceda",
     desc:
@@ -152,7 +152,7 @@ const projects: Project[] = [
 
   {
     num: "05",
-    image: "/images/projects/crouch-valley.jpg",
+    image: "/Projects/Screenshot 2026-08-02 170124.png",
     cat: "Pet Services · Business Website",
     title: "Crouch Valley Bespoke Dog Crating",
     desc:
@@ -167,7 +167,7 @@ const projects: Project[] = [
 
   {
     num: "06",
-    image: "/images/projects/carts-chicago.jpg",
+    image: "/Projects/Screenshot 2026-08-02 170015.png",
     cat: "Food Business · Brand Website",
     title: "Carts of Chicago",
     desc:
@@ -182,7 +182,7 @@ const projects: Project[] = [
 
   {
     num: "07",
-    image: "/images/projects/all-american-hotdog.jpg",
+    image: "/Projects/Screenshot 2026-08-02 165859.png",
     cat: "Food · Service Website",
     title: "All American Hot Dog",
     desc:
@@ -197,7 +197,7 @@ const projects: Project[] = [
 
   {
     num: "08",
-    image: "/images/projects/design-system.jpg",
+    image: "/Projects/Screenshot 2026-07-30 202607.png",
     cat: "Design System · UI Engineering",
     title: "Interface Design System",
     desc:
@@ -212,7 +212,7 @@ const projects: Project[] = [
 
   {
     num: "09",
-    image: "/images/projects/performance.jpg",
+    image: "/Projects/Screenshot 2026-07-30 202947.png",
     cat: "Performance · Web Optimization",
     title: "Performance Engineering",
     desc:
@@ -227,7 +227,7 @@ const projects: Project[] = [
 
   {
     num: "10",
-    image: "/images/projects/portfolio.jpg",
+    image: "/Projects/Screenshot 2026-08-02 165346.png",
     cat: "Creative Development · Portfolio",
     title: "Personal Portfolio Experience",
     desc:
@@ -252,13 +252,13 @@ const testimonials: Testimonial[] = [
   {
     quote:
       "Our new construction website finally reflects the quality of our work. The animations, layout, and professionalism have made a huge difference in how clients perceive our brand.",
-    author: "Sarah Adeyemi",
+    author: "Oluwatobiloba Adeyemi",
     role: "Managing Director, Scenthub Realty & Construction",
   },
   {
     quote:
       "The PerfectHome platform feels modern, responsive, and incredibly easy to use. Communication throughout the project was excellent, and every requirement was delivered.",
-    author: "Michael Bennett",
+    author: "Ayobami Bennett",
     role: "Operations Manager, PerfectHome",
   },
   {
@@ -267,12 +267,12 @@ const testimonials: Testimonial[] = [
     author: "Olivia Carter",
     role: "Owner, Cusceda",
   },
-  {
-    quote:
-      "Tomilayo delivered a polished business website that perfectly captured our brand. Professional, reliable, and a pleasure to work with from start to finish.",
-    author: "James Richardson",
-    role: "Director, Crouch Valley Bespoke Dog Crating",
-  },
+  // {
+  //   quote:
+  //     "Tomilayo delivered a polished business website that perfectly captured our brand. Professional, reliable, and a pleasure to work with from start to finish.",
+  //   author: "James Richardson",
+  //   role: "Director, Crouch Valley Bespoke Dog Crating",
+  // },
 ];
 
 
@@ -882,7 +882,7 @@ export default function Home() {
             <div>
 
               <strong>
-                7+
+                4+
               </strong>
 
               <span>
@@ -896,7 +896,7 @@ export default function Home() {
             <div>
 
               <strong>
-                40+
+                25+
               </strong>
 
               <span>
@@ -910,7 +910,7 @@ export default function Home() {
             <div>
 
               <strong>
-                98
+                96%
               </strong>
 
               <span>
@@ -1272,7 +1272,7 @@ export default function Home() {
 
 
               <h2>
-                Five projects, chosen for how they were solved.
+                Ten projects, chosen for how they were solved.
               </h2>
 
             </div>
@@ -1759,13 +1759,19 @@ export default function Home() {
 
               <a
 
-                href="#"
+                href="https://github.com/tomilayo21"
+
+                target="_blank"
+                
+                rel="noopener noreferrer"
 
                 className="btn btn-ghost"
 
               >
 
-                Download Résumé
+                {/* Download Résumé */}
+
+                View GitHub
 
 
                 <svg
